@@ -4,6 +4,6 @@
   </PropertyGroup>
   <ItemGroup>
     <ProjectReference Include="..\CK.SqlServer.Transform\CK.SqlServer.Transform.csproj" />
-    <PackageReference Include="CK.Testing" Version="18.0.0-0.uc-linux.0.ci.10" />
+    <PackageReference Include="CK.Testing" Version="18.0.0-0.uc-linux" />
   </ItemGroup>
 </Project>
